@@ -1,0 +1,2 @@
+_curses.color_pair
+curses.color_pair
